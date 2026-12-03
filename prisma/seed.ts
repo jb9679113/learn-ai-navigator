@@ -137,6 +137,15 @@ const resources = [
     myNotes: '适合初学者的项目。',
   },
   {
+    name: 'BotsTest',
+    url: 'https://botstest.com/',
+    description: '机器人与具身智能学习导航，浏览学习路线并按任务查找模型、数据集与评测基准。',
+    categoryName: '学习教程',
+    tags: ['具身智能', '机器人学习', '学习路线'],
+    difficulty: 'BEGINNER',
+    sourceType: 'WEBSITE',
+  },
+  {
     name: 'Figma 设计入门',
     url: 'https://www.figma.com/learn',
     description: '通过这门实践课程，开启您的 Figma 设计学习之路。我们将从零开始设计一个完整的产品界面。',
